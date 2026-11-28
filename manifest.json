@@ -1,0 +1,21 @@
+{
+  "name": "Chomp Swamp",
+  "short_name": "Chomp Swamp",
+  "description": "Florida Gators men's basketball: next game, TV, live scores and the Top 25.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0021A5",
+  "theme_color": "#0021A5",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
